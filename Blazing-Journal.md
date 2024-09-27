@@ -27,7 +27,5 @@ armor will be reduced. Consecutive activations will further lower the armor.
 Activated upon striking a mob with a how. Pulls nearby enemies close to the attacked mob and ignites them for a brief period.
 
 ### Wrathful Blades (!?)
-Not implemented
 
 ### Scalding Spikes (!?)
-Not implemented
