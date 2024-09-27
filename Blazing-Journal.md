@@ -14,7 +14,7 @@ other weapons.
 Activated upon striking a burning mob with an axe. Summons a guillotine that executes nearby mobs.
 Damage of this guillotine is considered a direct damage.
 
-### Meteoric Strike
+## Meteoric Strike
 Activated upon striking a mob with a shovel. Propells the mob away from you. If the mob was burning when it was struck,
 it will obtain a _Meteoric Strike_ effect that will cause other mobs that this one had collided with be propelled in
 a random direction; this effect will disappear after the mob stops moving.
